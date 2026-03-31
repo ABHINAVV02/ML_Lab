@@ -1,0 +1,2 @@
+Header: ['Outlook', 'Temperature', 'Humidity', 'Wind', 'Water', 'Forecast', 'Play']
+Final Hypothesis: ['Sunny', 'Warm', '?', 'Strong', 'Warm', 'Same']

@@ -1,0 +1,3 @@
+Decision Tree: {'Outlook': {'Sunny': {'Temperature': {'Cool': 'Yes', 'Mild': 'No', 'Hot': 'No'}}, 'Rain': {'Wind': {'Weak': 'Yes', 'Strong': 'No'}}, 'Overcast': 'Yes'}}
+New Sample: ['Sunny', 'Cool', 'High', 'Strong']
+Prediction: Yes

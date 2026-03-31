@@ -1,0 +1,3 @@
+Test Document: The team won the match in the stadium and scored goals
+Predicted Class: Sports
+Confusion Matrix: TP=2, TN=2, FP=0, FN=0
